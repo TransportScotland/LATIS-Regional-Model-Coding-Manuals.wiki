@@ -6,3 +6,5 @@ The majority of coding aspects will be relevant for each version of the SRM.
 
 The manual is provided as a common starting point for scheme and policy coding and testing, and is expected to be used alongside the relevant modelling Software guidance.  The manual will not cover all potential model application requirements, and some new infrastructure or policy proposals may need to be represented differently (particularly for new proposals which are less associated with previous transport models and/or forecasting). 
 
+[20211115 LATIS SRM Coding Manual Draft v1.pdf](https://github.com/TransportScotland/LATIS-Regional-Model-Coding-Manuals/files/8153479/20211115.LATIS.SRM.Coding.Manual.Draft.v1.pdf)
+
