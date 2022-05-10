@@ -4,4 +4,5 @@ This note also describes the specific files where coding alterations are made or
 
 The manual is provided as a common starting point for scheme and policy coding and testing, and is expected to be used alongside the relevant modelling software guidance.  The manual will not cover all potential model application requirements, and some new infrastructure or policy proposals may need to be represented differently (particularly for new and innovative proposals which may be less represented within the transport model and/or forecasting processes). 
 
-[20210907 LATIS SRTM Coding Manual Draft v1.0.pdf](https://github.com/TransportScotland/LATIS-Regional-Model-Coding-Manuals/files/8132214/20210907.LATIS.SRTM.Coding.Manual.Draft.v1.0.pdf)
+[20210907 LATIS SRTM Coding Manual Draft v1.1.pdf](https://github.com/TransportScotland/LATIS-Regional-Model-Coding-Manuals/files/8662044/20210907.LATIS.SRTM.Coding.Manual.Draft.v1.1.pdf)
+
